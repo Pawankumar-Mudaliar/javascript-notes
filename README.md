@@ -1,22 +1,28 @@
-<div align="center">
-  <img src="./banner.svg" alt="JavaScript Notes Animated Banner" width="100%" />
-</div>
 
----
+<img src="./banner.svg" alt="JavaScript Notes Banner" width="100%" />
 
-### 📖 About This Repository
-Welcome! This repository contains structured, subject-wise **JavaScript notes** compiled from **QSpiders** sessions.
+# JavaScript Notes
 
-Whether you are revising core concepts or preparing for interviews, anyone looking to gain **in-depth knowledge with clean, properly linked Obsidian notes** can freely refer to this repository.
+Welcome to my **JavaScript Notes Repository**!
 
----
+This repository contains structured, subject-wise **QSpiders study notes**, formatted specifically for **Obsidian**.
+
+These notes are organized to help anyone looking to gain in-depth knowledge of JavaScript, understand concepts clearly, and build strong fundamentals.
 
 > [!IMPORTANT]
-> **Constantly Updated:** New notes, code examples, and refinements are added regularly.  
-> If you download or clone this repository locally, **make sure to check back or pull the latest changes from GitHub** so you don't miss newly added notes!
+> **This repository is constantly updated!**
+>
+> New notes, explanations, and improvements are added regularly.
+>
+> If you download or clone this repository to your local system, make sure to check back frequently or pull the latest changes from GitHub to stay up to date.
+
+## How to Use
+
+You can access these notes in two ways:
+
+1. **Read Online:** Browse the `.md` files directly on GitHub.
+2. **Use Obsidian:** Clone or download this repository and open the `javascript-notes` folder as an Obsidian Vault.
 
 ---
 
-### 🚀 How to Use
-1. **Read Online:** Browse any `.md` file directly here on GitHub.
-2. **Best Experience (Obsidian):** Download or clone this repository and open the folder as an **Obsidian Vault** to explore linked concepts, diagrams, and formatted code blocks.
+**Happy Learning! 🚀**
