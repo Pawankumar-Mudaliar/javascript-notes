@@ -1,30 +1,84 @@
-<svg width="800" height="180" viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg">
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="180" viewBox="0 0 800 180">
+
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="50%" stop-color="#2b2305"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+    <linearGradient id="jsGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f7df1e">
+        <animate attributeName="stop-color"
+          values="#f7df1e;#ff9100;#ff4081;#f7df1e"
+          dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#ff9100">
+        <animate attributeName="stop-color"
+          values="#ff9100;#ff4081;#f7df1e;#ff9100"
+          dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#ff4081">
+        <animate attributeName="stop-color"
+          values="#ff4081;#f7df1e;#ff9100;#ff4081"
+          dur="6s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
-    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F7DF1E"/>
-      <stop offset="50%" stop-color="#FFA500"/>
-      <stop offset="100%" stop-color="#F7DF1E"/>
-    </linearGradient>
+
+    <filter id="jsGlow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <rect width="800" height="180" rx="15" fill="url(#bg)" stroke="#F7DF1E" stroke-width="2"/>
+  <rect width="800" height="180" rx="14" fill="#0d1117"/>
 
-  <circle cx="400" cy="90" r="60" fill="none" stroke="#F7DF1E" stroke-width="1.5" opacity="0.3">
-    <animate attributeName="r" values="40;140;40" dur="4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.5;0;0.5" dur="4s" repeatCount="indefinite"/>
+  <rect x="3" y="3" width="794" height="174" rx="12"
+        fill="none" stroke="url(#jsGradient)"
+        stroke-width="2.5" filter="url(#jsGlow)"
+        stroke-dasharray="120 40">
+    <animate attributeName="stroke-dashoffset"
+      from="0" to="-320" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="400" cy="90" r="52"
+          fill="none" stroke="url(#jsGradient)"
+          stroke-width="2" opacity="0.7">
+    <animate attributeName="r"
+      values="45;58;45" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+      values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/>
   </circle>
 
-  <text x="400" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="bold" fill="url(#glow)" text-anchor="middle">
-    JavaScript Notes — QSpiders
+  <circle cx="400" cy="90" r="40"
+          fill="none" stroke="url(#jsGradient)"
+          stroke-width="1" opacity="0.4">
+    <animate attributeName="r"
+      values="38;43;38" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="400" y="88" text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="43" font-weight="800"
+        letter-spacing="5" fill="url(#jsGradient)"
+        filter="url(#jsGlow)">
+    JAVASCRIPT
   </text>
 
-  <text x="400" y="122" font-family="Consolas, monospace" font-size="16" fill="#e6edf3" text-anchor="middle">
-    In-Depth Obsidian Vault • Constantly Updated
-    <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+  <text x="400" y="119" text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="12" letter-spacing="4"
+        fill="#c9d1d9">
+    QSPIDERS  •  SCRIPT  •  LEARN  •  CREATE
   </text>
+
+  <circle cx="95" cy="90" r="3" fill="#f7df1e">
+    <animate attributeName="opacity"
+      values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="705" cy="90" r="3" fill="#ff4081">
+    <animate attributeName="opacity"
+      values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
 </svg>
